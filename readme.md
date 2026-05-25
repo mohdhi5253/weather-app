@@ -39,7 +39,7 @@ A simple and responsive Weather Application built using **HTML**, **CSS**, and *
 
 ## 🔗 Live Demo
 
-https://your-link.com
+https://mohdhi5253.github.io/weather-app/
 
 ---
 
